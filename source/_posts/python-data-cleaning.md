@@ -16,7 +16,7 @@ tags:
 .post-body table.sample-table td { background: #ffffff; color: #333333; }
 </style>
 
-本次实践以老师提供的上海餐饮原始 CSV 数据为对象，用 Python（pandas）完成清洗、核验与导出。原始数据共 **96,399 行、11 个字段**；按统一规则清洗后得到 **64,028 行、9 个字段**，导出为《上海餐饮_清洗后.xlsx》和《上海餐饮_清洗后.csv》，并用独立复核脚本逐格比对，确认与参考结果完全一致。
+本次实践用 Python（pandas）对 **96,399 行**上海餐饮原始 CSV 数据进行清洗，最终得到 **64,028 行、9 个字段**并导出 CSV 与 Excel。
 
 <!-- more -->
 

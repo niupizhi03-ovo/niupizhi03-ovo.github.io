@@ -26,6 +26,10 @@ header.header {
   align-items: center !important;
   gap: 5px !important;
   line-height: 1.4 !important;
+  white-space: nowrap !important;
+}
+.menu .menu-item i {
+  flex-shrink: 0 !important;
 }
 .main-inner.index .post-block:first-of-type {
   padding-top: 8px !important;

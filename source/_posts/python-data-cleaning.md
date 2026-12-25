@@ -9,8 +9,8 @@ tags:
   - 劳动教育
 ---
 <style>
-.main-inner { max-width: 1060px !important; }
-.main-inner .post-body { max-width: 1060px !important; }
+.main-inner { width: 1040px !important; max-width: 100% !important; margin-left: auto !important; margin-right: auto !important; }
+.post-body { width: 100% !important; max-width: 100% !important; }
 .post-body table.sample-table { font-size: 12px; line-height: 1.35; border-collapse: collapse; margin: 12px auto 20px; }
 .post-body table.sample-table th, .post-body table.sample-table td { padding: 4px 6px !important; white-space: nowrap !important; border: 1px solid #e2e8f0; text-align: center; }
 .post-body table.sample-table th { background: #eef3f1; font-weight: 600; color: #1f3d34; }

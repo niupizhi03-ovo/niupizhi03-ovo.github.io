@@ -13,24 +13,6 @@ header.header {
 .site-subtitle {
   margin-top: 2px !important;
 }
-.menu {
-  margin-top: 4px !important;
-  margin-bottom: 0 !important;
-}
-.menu .menu-item {
-  padding: 2px 10px !important;
-}
-.menu .menu-item a {
-  display: inline-flex !important;
-  flex-direction: row !important;
-  align-items: center !important;
-  gap: 5px !important;
-  line-height: 1.4 !important;
-  white-space: nowrap !important;
-}
-.menu .menu-item i {
-  flex-shrink: 0 !important;
-}
 .main-inner.index .post-block:first-of-type {
   padding-top: 8px !important;
 }
@@ -68,8 +50,70 @@ header.header {
 .main-inner.index .post-footer {
   display: none !important;
 }
-.footer {
-  background: rgba(255, 255, 255, 0.88);
-  border-radius: 10px;
-  padding: 10px 0;
+
+/* 桌面端保持原有横向菜单与正文宽度（不影响移动端下拉菜单） */
+@media (min-width: 768px) {
+  .main-inner {
+    width: 1040px !important;
+    max-width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+  .post-body {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+  .menu {
+    margin-top: 4px !important;
+    margin-bottom: 0 !important;
+  }
+  .menu .menu-item {
+    padding: 2px 10px !important;
+  }
+  .menu .menu-item a {
+    display: inline-flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 5px !important;
+    line-height: 1.4 !important;
+    white-space: nowrap !important;
+  }
+  .menu .menu-item i {
+    flex-shrink: 0 !important;
+  }
+}
+
+/* 手机端首页卡片与页脚适配 */
+@media (max-width: 767px) {
+  body {
+    background-attachment: scroll !important;
+    background-position: center top !important;
+  }
+  .main-inner.index {
+    width: auto !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding: 0 14px 8px !important;
+    box-sizing: border-box !important;
+  }
+  .main-inner.index .post-block,
+  .main-inner.index .post-block:first-of-type {
+    width: auto !important;
+    box-sizing: border-box !important;
+    padding: 12px 14px !important;
+    margin: 0 0 12px !important;
+  }
+  .main-inner.index .post-block .post-title {
+    font-size: 19px !important;
+  }
+  .main-inner.index .post-block .post-meta {
+    font-size: 11px !important;
+  }
+  .main-inner.index .post-block .post-meta .post-meta-item {
+    margin-right: 6px !important;
+  }
+  .footer {
+    margin: 4px 14px 96px !important;
+  }
 }

@@ -10,3 +10,111 @@
     display: none !important;
   }
 }
+
+/* 手机端全局布局修正：消除横向溢出、标题居中不被顶栏裁切、下拉菜单与页脚对齐 */
+@media (max-width: 767px) {
+  html, body {
+    overflow-x: hidden !important;
+    max-width: 100% !important;
+  }
+  header.header {
+    padding-top: 26px !important;
+    width: auto !important;
+  }
+  .site-brand-container {
+    position: relative !important;
+    display: block !important;
+    width: 100% !important;
+  }
+  .site-nav-search:empty {
+    display: none !important;
+  }
+  .site-nav-toggle {
+    position: absolute !important;
+    right: 6px !important;
+    top: 2px !important;
+    width: 36px !important;
+    height: 36px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  .site-meta {
+    width: 100% !important;
+    text-align: center !important;
+    margin: 0 !important;
+  }
+  .brand {
+    padding: 3px 14px !important;
+    border-radius: 3px;
+    line-height: 1.4 !important;
+  }
+  .brand .site-title {
+    line-height: 1.4 !important;
+  }
+  .site-subtitle {
+    margin-top: 8px !important;
+  }
+  body:not(.site-nav-on) .site-nav {
+    height: 0 !important;
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+    visibility: hidden !important;
+  }
+  body.site-nav-on .site-nav {
+    height: auto !important;
+    max-height: 420px;
+    padding-top: 8px !important;
+    padding-bottom: 8px !important;
+    visibility: visible !important;
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 8px;
+    margin: 8px 14px 10px;
+    width: auto !important;
+  }
+  .main-menu.menu {
+    border-top: 0 !important;
+    border-bottom: 0 !important;
+    padding: 4px 0 !important;
+    margin: 0 !important;
+    text-align: center !important;
+  }
+  .main-menu .menu-item {
+    display: block !important;
+    margin: 2px 0 !important;
+    padding: 0 !important;
+  }
+  .main-menu .menu-item a {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 6px !important;
+    width: auto !important;
+    padding: 8px 10px !important;
+    font-size: 14px !important;
+    line-height: 1.4 !important;
+    border-bottom: 0 !important;
+    white-space: nowrap !important;
+  }
+  .main-menu .menu-item i {
+    width: auto !important;
+    line-height: inherit !important;
+    margin: 0 !important;
+  }
+  .footer {
+    margin: 10px 14px 96px !important;
+    padding: 12px 8px !important;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.92);
+    box-sizing: border-box !important;
+    width: auto !important;
+    line-height: 1.7 !important;
+  }
+  .footer-inner {
+    width: auto !important;
+    padding: 0 !important;
+  }
+  .footer .copyright, .footer .powered-by {
+    font-size: 12px !important;
+  }
+}

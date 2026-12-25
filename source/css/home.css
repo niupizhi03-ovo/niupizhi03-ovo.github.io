@@ -89,6 +89,9 @@ header.header {
     background-attachment: scroll !important;
     background-position: center top !important;
   }
+  header.header {
+    padding-top: calc(24px + env(safe-area-inset-top, 0px)) !important;
+  }
   .main-inner.index {
     width: auto !important;
     max-width: 100% !important;
@@ -113,7 +116,7 @@ header.header {
   .main-inner.index .post-block .post-meta .post-meta-item {
     margin-right: 6px !important;
   }
-  .footer {
-    margin: 4px 14px 96px !important;
+  .footer, .footer.footer-fixed {
+    margin: 4px 14px 72px !important;
   }
 }

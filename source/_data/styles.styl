@@ -18,7 +18,7 @@
     max-width: 100% !important;
   }
   header.header {
-    padding-top: 26px !important;
+    padding-top: calc(24px + env(safe-area-inset-top, 0px)) !important;
     width: auto !important;
   }
   .site-brand-container {
@@ -101,11 +101,15 @@
     line-height: inherit !important;
     margin: 0 !important;
   }
-  .footer {
-    margin: 10px 14px 96px !important;
+  .footer, .footer.footer-fixed {
+    position: static !important;
+    bottom: auto !important;
+    left: auto !important;
+    right: auto !important;
+    margin: 10px 14px 72px !important;
     padding: 12px 8px !important;
     border-radius: 10px;
-    background: rgba(255, 255, 255, 0.92);
+    background: rgba(255, 255, 255, 0.94);
     box-sizing: border-box !important;
     width: auto !important;
     line-height: 1.7 !important;

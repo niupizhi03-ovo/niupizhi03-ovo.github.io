@@ -1,0 +1,58 @@
+/* 宽屏展开左侧边栏时正文整体右移，避免遮挡文章列表与导航 */
+@media (min-width: 1050px) {
+  body.sidebar-active {
+    padding-left: 320px !important;
+  }
+  body.sidebar-active .sidebar {
+    left: 0 !important;
+  }
+  body.sidebar-active .sidebar-dimmer {
+    display: none !important;
+  }
+}
+
+/* 首页背景与文章卡片样式 */
+body.index {
+  background: url('/images/home-bg.jpg') no-repeat center top fixed;
+  background-size: cover;
+}
+body.index header.header {
+  padding-top: 34px;
+  background: transparent;
+}
+body.index .site-brand-container {
+  margin-bottom: 12px;
+}
+body.index .site-subtitle {
+  margin-top: 6px;
+}
+body.index .menu {
+  margin-top: 8px;
+}
+body.index .post-block:first-of-type {
+  padding-top: 16px;
+}
+body.index .post-block {
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 10px;
+  padding: 18px 28px 14px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 18px rgba(35, 60, 50, 0.08);
+}
+body.index .post-block .post-title {
+  font-size: 23px;
+  line-height: 1.35;
+  margin-bottom: 8px;
+}
+body.index .post-block .post-meta {
+  margin-bottom: 8px;
+}
+body.index .post-block .post-body {
+  font-size: 15px;
+  line-height: 1.7;
+}
+body.index .footer {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 10px;
+  padding: 12px 0;
+}

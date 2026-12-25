@@ -22,8 +22,12 @@ sidebar:
   display: always
 
 avatar:
+  url: /images/avatar.png
   rounded: true
   rotated: false
+
+custom_file_path:
+  style: source/_data/styles.styl
 
 site_state: true
 

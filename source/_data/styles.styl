@@ -16,6 +16,9 @@
   html, body {
     max-width: 100% !important;
   }
+  body {
+    padding-bottom: calc(112px + env(safe-area-inset-bottom, 0px)) !important;
+  }
   header.header {
     padding-top: calc(24px + env(safe-area-inset-top, 0px)) !important;
     width: auto !important;
@@ -105,7 +108,7 @@
     bottom: auto !important;
     left: auto !important;
     right: auto !important;
-    margin: 10px 14px 72px !important;
+    margin: 10px 14px 0 !important;
     padding: 12px 8px !important;
     border-radius: 10px;
     background: rgba(255, 255, 255, 0.94);
